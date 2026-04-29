@@ -1,0 +1,97 @@
+LTU Faculty Directory — Key Contacts
+Source: Lawrence Technological University Faculty & Staff
+==============================================================
+
+COLLEGE OF ENGINEERING
+-----------------------
+Department of Electrical and Computer Engineering (ECE)
+  Contact: ece@ltu.edu | A. Alfred Taubman Engineering Complex
+
+Department of Mechanical Engineering (ME)
+  Contact: me@ltu.edu | A. Alfred Taubman Engineering Complex
+
+Department of Civil and Architectural Engineering (CAE)
+  Contact: cae@ltu.edu | Engineering Complex
+
+Department of Biomedical Engineering
+  Contact: bme@ltu.edu
+
+Department of Industrial and Systems Engineering
+  Research areas: Manufacturing, logistics, human factors
+
+Department of Automotive Engineering
+  Unique program — focus on vehicle systems, powertrain, EV technology
+
+COLLEGE OF BUSINESS AND INFORMATION TECHNOLOGY (COBIT)
+-------------------------------------------------------
+Department of Business Administration
+  Programs: MBA, BS Business, Business Data Analytics
+  Contact: business@ltu.edu
+
+Department of Information Technology
+  Programs: MSIT, BS IT
+  Contact: it@ltu.edu
+
+Department of Computer Science
+  Programs: MS Computer Science, BS Computer Science, AI specialization
+  Contact: cs@ltu.edu
+  Research: Artificial Intelligence, Machine Learning, Cybersecurity, Data Science
+
+COLLEGE OF ARTS AND SCIENCES
+-----------------------------
+Department of Mathematics and Computer Science
+  Contact: math@ltu.edu
+  Courses: Calculus, Linear Algebra, Statistics, Discrete Math
+
+Department of Natural Sciences
+  Programs: Biochemistry, Chemistry, Physics
+  Research: Biomedical research, environmental science
+
+Department of Social Sciences and Communication
+  Programs: Psychology, Communication, Liberal Studies
+
+COLLEGE OF ARCHITECTURE AND DESIGN
+------------------------------------
+Department of Architecture
+  Programs: Bachelor of Architecture (5-year), MS Architecture
+  Contact: arch@ltu.edu
+  Accreditation: NAAB accredited
+
+Department of Industrial Design
+  Focus: Product design, UX, manufacturing
+
+COLLEGE OF HEALTH SCIENCES
+---------------------------
+Physician Assistant Program
+  Application: Through CASPA portal
+  Contact: pa@ltu.edu
+  Prerequisites: Bachelor's degree required, healthcare experience required
+
+Cardiovascular Perfusion Program
+  One of few such programs in the US
+  Contact: healthsciences@ltu.edu
+
+ACADEMIC ADVISING
+-----------------
+Academic advising is available through each college.
+Contact your department's advising office for:
+  - Degree planning and course selection
+  - Graduation requirement checks
+  - Course substitutions and waivers
+
+General advising: advising@ltu.edu
+One Stop Center: onestop@ltu.edu | 248-204-3160
+
+FACULTY OFFICE HOURS
+--------------------
+Faculty office hours vary by instructor.
+Check Canvas (my.ltu.edu) for your professor's office hours.
+Contact professors directly via LTU email (firstname.lastname@ltu.edu)
+
+RESEARCH CENTERS AT LTU
+------------------------
+Center for Innovative Materials Research (CIMR)
+Center for Connected and Autonomous Vehicles (CCAV)
+Artificial Intelligence Research Group
+Biomedical Engineering Research Lab
+Environmental Research Center

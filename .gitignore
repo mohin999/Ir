@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+backend/vectorstore/
+node_modules/
+frontend/build/
+.DS_Store
+*.log
